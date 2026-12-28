@@ -15,7 +15,7 @@ Hardware:
 Software:
 * Sublime & Neovim - I've used Sublime for close to 5 years as the daily driver, recently started incorporating Neovim but buffer management is a bit clunky in my setup at the moment
 * iTerm and Ghostty - I love Ghostty but will continue to use iTerm until Ghostty releases search 
-* SQLPro Studio - I've been trying to use mysql and pgsql more via the command line but having a gui is sometimes very nice; so much so that my friend and I even started [making one](https://github.com/Ocelmot/DBExplorer).
+* SQLPro Studio - I've been trying to use mysql and pgsql more via the command line but having a gui is sometimes very nice; so much so that my friend and I even started making one.
 * Bear - if I ever jump to Linux I'll have to find a replacement but Bear is the one thing I'll really miss
 * Spark - for email
 * NetNewsWire - for rss
